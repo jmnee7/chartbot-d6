@@ -1,5 +1,5 @@
 {
-  "collectedAtKST": "2026-12-27 03:00:00",
+  "collectedAtKST": "2026-12-27 07:00:00",
   "artist": "DAY6",
   "tracks": [
     {
@@ -10,7 +10,7 @@
   ],
   "melon_top100": [
     {
-      "rank": 68,
+      "rank": 67,
       "title": "한 페이지가 될 수 있게",
       "artist": "DAY6 (데이식스)",
       "album": "The Book of Us : Gravity",
@@ -45,7 +45,7 @@
   "melon_hot100": [],
   "melon": [
     {
-      "rank": 68,
+      "rank": 67,
       "title": "한 페이지가 될 수 있게",
       "artist": "DAY6 (데이식스)",
       "album": "The Book of Us : Gravity",
@@ -77,20 +77,11 @@
       "change": 0
     }
   ],
-  "genie": [
-    {
-      "rank": 86,
-      "title": "HAPPY",
-      "artist": "DAY6 (데이식스)",
-      "album": "Fourever",
-      "albumArt": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/084/877/280/84877280_1710728168568_1_140x140.JPG/dims/resize/Q_80,0",
-      "change": 0
-    }
-  ],
+  "genie": [],
   "bugs": [],
   "vibe": [
     {
-      "rank": 72,
+      "rank": 70,
       "title": "한 페이지가 될 수 있게",
       "artist": "DAY6(데이식스)",
       "album": "The Book of Us : Gravity",
@@ -98,7 +89,7 @@
       "change": 0
     },
     {
-      "rank": 98,
+      "rank": 89,
       "title": "HAPPY",
       "artist": "DAY6(데이식스)",
       "album": "Fourever",
