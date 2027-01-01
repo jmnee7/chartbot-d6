@@ -1,5 +1,5 @@
 {
-  "collectedAtKST": "2027-01-01 07:00:00",
+  "collectedAtKST": "2027-01-01 12:00:00",
   "artist": "DAY6",
   "tracks": [
     {
@@ -8,78 +8,12 @@
       "releaseDate": "2025-05-07"
     }
   ],
-  "melon_top100": [
-    {
-      "rank": 46,
-      "title": "한 페이지가 될 수 있게",
-      "artist": "DAY6 (데이식스)",
-      "album": "The Book of Us : Gravity",
-      "albumArt": "https://cdnimg.melon.co.kr/cm/album/images/103/07/346/10307346_500.jpg?84c9c2f6f52301ab6327b78cf41efe82/melon/resize/120/quality/80/optimize",
-      "change": 0
-    },
-    {
-      "rank": 59,
-      "title": "HAPPY",
-      "artist": "DAY6 (데이식스)",
-      "album": "Fourever",
-      "albumArt": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg?8cb5c0486469bbe05f7dd895ec073d72/melon/resize/120/quality/80/optimize",
-      "change": 0
-    },
-    {
-      "rank": 70,
-      "title": "예뻤어",
-      "artist": "DAY6 (데이식스)",
-      "album": "Every DAY6 February",
-      "albumArt": "https://cdnimg.melon.co.kr/cm/album/images/100/36/099/10036099_500.jpg?7374810860bfc17f2a70dc7a39124ead/melon/resize/120/quality/80/optimize",
-      "change": 0
-    },
-    {
-      "rank": 71,
-      "title": "Welcome to the Show",
-      "artist": "DAY6 (데이식스)",
-      "album": "Fourever",
-      "albumArt": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg?8cb5c0486469bbe05f7dd895ec073d72/melon/resize/120/quality/80/optimize",
-      "change": 0
-    }
-  ],
+  "melon_top100": [],
   "melon_hot100": [],
-  "melon": [
-    {
-      "rank": 46,
-      "title": "한 페이지가 될 수 있게",
-      "artist": "DAY6 (데이식스)",
-      "album": "The Book of Us : Gravity",
-      "albumArt": "https://cdnimg.melon.co.kr/cm/album/images/103/07/346/10307346_500.jpg?84c9c2f6f52301ab6327b78cf41efe82/melon/resize/120/quality/80/optimize",
-      "change": 0
-    },
-    {
-      "rank": 59,
-      "title": "HAPPY",
-      "artist": "DAY6 (데이식스)",
-      "album": "Fourever",
-      "albumArt": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg?8cb5c0486469bbe05f7dd895ec073d72/melon/resize/120/quality/80/optimize",
-      "change": 0
-    },
-    {
-      "rank": 70,
-      "title": "예뻤어",
-      "artist": "DAY6 (데이식스)",
-      "album": "Every DAY6 February",
-      "albumArt": "https://cdnimg.melon.co.kr/cm/album/images/100/36/099/10036099_500.jpg?7374810860bfc17f2a70dc7a39124ead/melon/resize/120/quality/80/optimize",
-      "change": 0
-    },
-    {
-      "rank": 71,
-      "title": "Welcome to the Show",
-      "artist": "DAY6 (데이식스)",
-      "album": "Fourever",
-      "albumArt": "https://cdnimg.melon.co.kr/cm2/album/images/114/44/397/11444397_20240318115810_500.jpg?8cb5c0486469bbe05f7dd895ec073d72/melon/resize/120/quality/80/optimize",
-      "change": 0
-    }
-  ],
+  "melon": [],
   "genie": [
     {
-      "rank": 71,
+      "rank": 65,
       "title": "HAPPY",
       "artist": "DAY6 (데이식스)",
       "album": "Fourever",
@@ -87,11 +21,19 @@
       "change": 0
     },
     {
-      "rank": 72,
+      "rank": 71,
       "title": "한 페이지가 될 수 있게",
       "artist": "DAY6 (데이식스)",
       "album": "The Book of Us : Gravity",
       "albumArt": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/081/244/101/81244101_1563174738943_1_140x140.JPG/dims/resize/Q_80,0",
+      "change": 0
+    },
+    {
+      "rank": 100,
+      "title": "Welcome to the Show",
+      "artist": "DAY6 (데이식스)",
+      "album": "Fourever",
+      "albumArt": "https://image.genie.co.kr/Y/IMAGE/IMG_ALBUM/084/877/280/84877280_1710728168568_1_140x140.JPG/dims/resize/Q_80,0",
       "change": 0
     }
   ],
@@ -99,7 +41,15 @@
   "vibe": [],
   "flo": [
     {
-      "rank": 94,
+      "rank": 80,
+      "title": "행운을 빌어 줘",
+      "artist": "원필 (DAY6)",
+      "album": "Pilmography",
+      "albumArt": "https://cdn.music-flo.com/image/v2/album/731/498/07/04/407498731_62007f2d_s.jpg?1644199728409/dims/resize/1000x1000/quality/90",
+      "change": 0
+    },
+    {
+      "rank": 87,
       "title": "한 페이지가 될 수 있게",
       "artist": "DAY6 (데이식스)",
       "album": "The Book of Us : Gravity",
